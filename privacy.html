@@ -29,7 +29,7 @@
 <div class="wrap">
   <div class="kicker">Blurtrack</div>
   <h1>Privacy Policy</h1>
-  <div class="date">Last updated 28 December 2026</div>
+  <div class="date">Last updated 29 December 2026</div>
 
   <p class="lead">Blurtrack blurs faces and objects in your videos. The work is done on your iPhone or iPad, and we
   never receive your videos.</p>
@@ -37,7 +37,8 @@
   <div class="card">
     <strong>The short version:</strong> Your videos, the faces in them and your projects stay on your device. There are
     no accounts, no ads and no tracking across apps. Ideas and messages you choose to send us are stored on our own
-    feedback server. Usage data is only sent if the app asks you and you say yes.
+    feedback server. The app also sends usage data, such as which steps work, until
+    you turn it off in Settings. It never includes your videos or the faces in them.
   </div>
 
   <h2>Who we are</h2>
@@ -91,26 +92,37 @@
   You can also email us with the title of your idea.</p>
   <p>The legal basis is our legitimate interest in hearing from users and answering them (GDPR Art. 6(1)(f)).</p>
 
-  <h2>Usage data (only if you say yes)</h2>
-  <p>Blurtrack may ask whether you want to share usage data. Nothing is sent before you say yes, the app works the same
-  if you say no, and you can change your mind at any time in <span class="muted">Settings → Share usage data</span>. If you have never been
-  asked, no usage data is sent.</p>
-  <p>If you say yes, the app sends events to <strong>Amplitude</strong>, our analytics provider: that the app was
-  opened, which introduction pages you saw and what you answered that you film most, that a video was imported, scanned
-  or exported and whether it worked, how long that took, the length of the video and the number of faces as rough groups
+  <h2>Usage data (you can turn it off)</h2>
+  <p>Blurtrack collects usage data to show us which steps work and what fails. It is on when you install the app. You can
+  turn it off at any time in <span class="muted">Settings → Share usage data</span>, and the app works the same without it.
+  Versions without that switch send no usage data.</p>
+  <p>While it is on, the app sends events to <strong>Amplitude</strong>, our analytics provider: that the app was
+  opened and how many days it is since the first time, which introduction pages you saw and what you answered that you
+  film most, that you opened the video picker, that a video was imported, scanned or exported, whether it worked and why
+  it stopped, how far a scan had come when you left, which kinds of editing tools you used, how many changes and undos you made and
+  whether tracking worked, how long these things took, the length of the video and the number of faces as rough groups
   (such as “15–60 s” and “2–4”), how many exports you have used, and that the Pro page was shown, closed or used to buy
-  or restore. Amplitude also receives the device model, iOS version, app version and language, and a random identifier.
+  or restore. Amplitude also receives the device model, iOS version, app version and language, whether the app
+  came from the App Store or TestFlight, and random identifiers.
   Collection of IP address, location, mobile carrier and Apple's device identifiers is turned off. The data is stored in
   the EU.</p>
-  <p>If you say yes, purchases you make after that are also reported to <strong>RevenueCat</strong>: which plan, price and
+  <p>While it is on, purchases you make are also reported to <strong>RevenueCat</strong>: which plan, price and
   currency, dates, renewals and cancellations, Apple's transaction identifiers, the store country, app and iOS version,
-  device model, and the same random identifier. Like any internet service it sees your IP address when the app connects.
+  device model, and the same random identifier. Like any internet service it sees your IP address when the app connects, and can tell
+  which country it belongs to.
   RevenueCat processes this on our behalf on servers in the United States, under its data processing terms and the
   safeguards they provide.</p>
   <p>We <strong>never</strong> send videos, pictures, face data, positions in the picture, file names, project names or
   text you have written. The data is not linked to your name or email, and is not used for advertising or combined with
-  data from other apps. The legal basis is your consent (GDPR Art. 6(1)(a)). When you switch it off, the app stops sending
-  events and reporting purchases, and you can ask us to delete what was sent.</p>
+  data from other apps. We do not record your screen. The legal basis is our legitimate interest in improving the app (GDPR Art. 6(1)(f)), and
+  you can object by turning it off. When you do, the app stops sending
+  events and reporting purchases, and you can ask us to delete what was sent: tap
+  <span class="muted">Settings → Copy usage data ID</span> and send us the ID in the Feedback chat or by email. Do this before you
+  delete the app: without the ID we cannot tell which data is yours.</p>
+  <p><strong>How long we keep it.</strong> Events in Amplitude are deleted automatically 12 months after we receive them.
+  The random identifier, with details such as the device model and app version, is kept until you ask us to delete it or
+  we stop using Amplitude. Purchase records in RevenueCat are kept for as long as we use RevenueCat, because a
+  subscription can renew for years, or until you ask us to delete them. When we stop using a provider, we have our data there deleted.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
@@ -129,6 +141,10 @@
   the App Store whether you have Pro, and Apple gives us sales reports that do not identify you. If you share analytics
   with app developers in your device settings, Apple may also send us crash reports and usage statistics.</p>
 
+  <h2>Sharing</h2>
+  <p>When you share an exported video, the app hands it to the iOS share sheet. What happens next is up to you and the app
+  you share it with.</p>
+
   <h2>Permissions</h2>
   <ul>
     <li><strong>Photos (add only)</strong> — to save finished videos.</li>
@@ -141,6 +157,10 @@
   <p>If you email us, we receive your address and what you write. We use it only to answer you, and delete it when it is no
   longer needed or when you ask. Please do not send us videos of other people.</p>
 
+  <h2>Security</h2>
+  <p>Everything the app sends is encrypted on the way (HTTPS), and only goes to the services named here. Data on your device is protected
+  by iOS and iPadOS like other app data. No system is perfectly secure, so we collect as little as possible.</p>
+
   <h2>Children</h2>
   <p>Blurtrack is not directed at children. It has no accounts and no ads, and users cannot message each other. If you
   believe a child has sent us personal information, contact us and we will delete it.</p>
@@ -149,11 +169,12 @@
   <p>Your videos and projects are only on your device, so we cannot see, retrieve or delete them for you. For information
   you have sent us, you can ask for access, correction, deletion or a copy, object to our use of it, and withdraw consent.
   You can also complain to the Norwegian Data Protection Authority (Datatilsynet) or your local authority.</p>
-  <p><strong>California residents:</strong> we do not sell or share personal information as defined by the CCPA/CPRA.</p>
+  <p><strong>California residents:</strong> we do not sell or share personal information as defined by the CCPA/CPRA. You may
+  ask what we hold about you and ask us to delete it, and we will not treat you differently for asking.</p>
 
   <h2>Changes to this policy</h2>
   <p>If the app starts handling information in a new way, we will update this page and the date at the top before that
-  change ships.</p>
+  change ships, and mention important changes in the app's update notes.</p>
 
   <hr>
   <p class="muted">Questions? Email <a href="mailto:sander.b.lyngstad@gmail.com">sander.b.lyngstad@gmail.com</a>.</p>
